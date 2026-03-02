@@ -1,0 +1,13 @@
+{
+  "ekf": {
+    "rmse_position_m": 0.5866,
+    "max_drift_m": 1.0622,
+    "max_uncertainty_m": 4.707
+  },
+  "mission": {
+    "waypoints_total": 8,
+    "waypoints_reached": 0,
+    "mission_complete": false,
+    "avg_arrival_error": null
+  }
+}
